@@ -1,0 +1,4 @@
+interface:
+  display_name: "Paper Problem Solver"
+  short_description: "Search OpenAlex and arXiv, then generate deep reports"
+  default_prompt: "Help me collect papers from OpenAlex and arXiv, analyze them, and solve my research problem with a detailed report."
